@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sousou Tchad Makeup | Coiffure et beauté à N’Djamena</title>
+<meta name="description" content="Salon de coiffure et de beauté à N’Djamena. Choisissez votre coiffure et réservez par WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<video class="film" id="film" autoplay muted loop playsinline poster="video/poster.jpg">
+  <source src="video/ambiance.mp4" type="video/mp4">
+</video>
+<div class="voile" id="voile"></div>
+
+<header class="nav" id="nav">
+  <a class="logo" href="#haut">Sousou Tchad</a>
+  <a class="nav-cta" href="#reservation">Réserver</a>
+</header>
+
+<section class="hero" id="haut">
+  <div class="hero-in" id="heroIn">
+    <h1>Sousou Tchad Makeup</h1>
+    <p>Coiffures d’exception et beauté, à N’Djamena</p>
+    <a class="btn" href="#coiffures">Choisir ma coiffure</a>
+  </div>
+</section>
+
+<section class="bloc" id="salon">
+  <h2>Le salon</h2>
+  <p class="lead">Velours bordeaux, murs roses, touches dorées : un lieu où l’on prend le temps de se faire belle.</p>
+  <div class="salon">
+    <figure class="rev"><img src="images/salon/salon-1.jpg" alt="Coin maquillage avec miroir lumineux" loading="lazy"></figure>
+    <figure class="rev"><img src="images/salon/salon-2.jpg" alt="Mur de fleurs et fauteuils en velours rouge" loading="lazy"></figure>
+    <figure class="rev"><img src="images/salon/salon-3.jpg" alt="Poste de coiffure avec fauteuil rose" loading="lazy"></figure>
+    <figure class="rev"><img src="images/salon/salon-4.jpg" alt="Roses et décoration dorée" loading="lazy"></figure>
+    <figure class="rev"><img src="images/salon/salon-5.jpg" alt="Salon d’attente" loading="lazy"></figure>
+  </div>
+</section>
+
+<section class="bloc" id="coiffures">
+  <h2>Nos coiffures</h2>
+  <p class="lead">Touchez celle qui vous plaît, puis passez à la réservation.</p>
+  <div class="galerie" id="galerie"></div>
+</section>
+
+<section class="bloc" id="reservation">
+  <h2>Réserver votre moment</h2>
+  <div class="resa">
+    <aside class="apercu" id="apercu">
+      <p class="vide" id="vide">Aucune coiffure choisie pour l’instant. <a href="#coiffures">Parcourir les coiffures</a></p>
+      <img id="apercuImg" alt="" hidden>
+      <p class="apercu-nom" id="apercuNom" hidden></p>
+    </aside>
+    <form id="form" novalidate>
+      <label for="nom">Votre nom</label>
+      <input type="text" id="nom" autocomplete="name" placeholder="Ex : Amina Mahamat">
+
+      <label for="tel">Votre numéro de téléphone</label>
+      <input type="tel" id="tel" autocomplete="tel" placeholder="Ex : 66 00 00 00">
+
+      <div class="row">
+        <div><label for="date">Jour souhaité</label><input type="date" id="date"></div>
+        <div><label for="heure">Heure souhaitée</label><input type="time" id="heure"></div>
+      </div>
+
+      <label for="note">Précisions (facultatif)</label>
+      <textarea id="note" placeholder="Ex : cheveux longs, coiffure de mariage…"></textarea>
+
+      <p class="erreur" id="erreur" role="alert"></p>
+      <button class="btn envoyer" type="submit">Envoyer ma demande par WhatsApp</button>
+    </form>
+  </div>
+</section>
+
+<footer>© Sousou Tchad Makeup, N’Djamena</footer>
+
+<div class="choix" id="choix" aria-live="polite">
+  <img id="choixImg" alt="">
+  <span id="choixNom"></span>
+  <a class="btn petit" href="#reservation">Réserver cette coiffure</a>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

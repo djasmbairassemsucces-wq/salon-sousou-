@@ -1,0 +1,11 @@
+SOUSSOU TCHAD MAKEUP - Site luxe
+
+1. Dézippe le dossier, ouvre-le dans VS Code, puis ouvre index.html dans le navigateur
+   (connecté à internet pour les polices ; sans internet, le site s'affiche avec des polices de secours).
+2. Numéro WhatsApp : ligne NUMERO_WHATSAPP au début de script.js (indicatif sans le +).
+3. Ajouter une coiffure : mets la photo dans images/coupes/ puis ajoute une ligne dans la liste "coupes" de script.js.
+   Une photo introuvable disparaît toute seule : aucun bloc vide.
+4. Vidéo de fond : video/ambiance.mp4 (poster : video/poster.jpg).
+
+ATTENTION : les photos de coiffures sont provisoires (images trouvées sur internet, certaines avec le nom
+d'un photographe). Elles servent à la démonstration : remplace-les par les vraies photos du salon avant mise en ligne.
